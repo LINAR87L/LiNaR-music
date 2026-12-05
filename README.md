@@ -1,7 +1,8 @@
 import { createClient } from '@supabase/supabase-js'
 
-const supabaseUrl = 'ВАШ_SUPABASE_URL'
-const supabaseAnonKey = 'ВАШ_ANON_KEY'
+const supabaseUrl =
+https://hlnxtzgokcxtevfujkec.supabase.co
+const supabaseAnonKey = 'sb_publishable_TeqJF59HNlLmh7689dgfjA_J3PRHCYp'
 const supabase = createClient(supabaseUrl, supabaseAnonKey)
 
 async function signUpUser(email, password, username) {
