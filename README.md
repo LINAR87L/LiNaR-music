@@ -47,5 +47,4 @@ async function initOnlineStatus(user) {
         })
       }
     })
-}
-обновление 
+}обновление 
